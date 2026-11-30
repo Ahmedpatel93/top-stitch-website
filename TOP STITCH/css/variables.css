@@ -1,0 +1,36 @@
+:root {
+    /* Brand Colours */
+    --color-charcoal: #1C1C1C;
+    --color-ivory: #F7F3EA;
+    --color-gold: #B08D57;
+    --color-cream: #FCFAF5;
+    --color-text: #1C1C1C;
+    --color-muted: #6B6B6B;
+    --color-border: #E5E0D6;
+    --color-whatsapp: #25D366;
+
+    /* Typography */
+    --font-heading: "Playfair Display", Georgia, serif;
+    --font-body: "Inter", Arial, sans-serif;
+
+    /* Layout */
+    --container-width: 1280px;
+    --mobile-padding: 18px;
+    --desktop-padding: 32px;
+
+    /* Spacing */
+    --space-xs: 8px;
+    --space-sm: 12px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 40px;
+    --space-2xl: 64px;
+    --space-3xl: 96px;
+
+    /* Borders */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+
+    /* Effects */
+    --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.06);
+}

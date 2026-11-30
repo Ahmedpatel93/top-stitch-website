@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | TOP STITCH</title>
+    <meta name="description" content="Complete your TOP STITCH order request and send it directly through WhatsApp.">
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/pages/checkout.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="TOP STITCH Home">
+            <img src="assets/logo/top-stitch-logo.png"
+                 alt="TOP STITCH"
+                 class="brand-logo">
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="shop.html" class="nav-link">Shop</a>
+            <a href="size-guide.html" class="nav-link">Size Guide</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="cart.html" class="header-cart" aria-label="Shopping cart">
+            <span aria-hidden="true">🛒</span>
+            <span class="cart-count" id="header-cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+<main class="checkout-page">
+
+    <section class="checkout-heading">
+        <p class="eyebrow">ALMOST THERE</p>
+        <h1>Checkout</h1>
+        <p>Share your details so our team can assist with your order.</p>
+    </section>
+
+    <div class="checkout-layout" id="checkout-content">
+
+        <section class="checkout-form-section">
+            <h2>Customer Details</h2>
+            <p class="checkout-section-description">
+                Please enter the details below accurately.
+            </p>
+
+            <form id="checkout-form">
+
+                <div class="form-field">
+                    <label for="customer-name">Full Name <span>*</span></label>
+                    <input
+                        type="text"
+                        id="customer-name"
+                        name="customerName"
+                        autocomplete="name"
+                        maxlength="100"
+                        required
+                        placeholder="Enter your full name">
+                </div>
+
+                <div class="form-field">
+                    <label for="customer-mobile">Mobile Number <span>*</span></label>
+                    <input
+                        type="tel"
+                        id="customer-mobile"
+                        name="mobile"
+                        autocomplete="tel"
+                        inputmode="tel"
+                        maxlength="16"
+                        required
+                        placeholder="Enter your mobile number"
+                        pattern="[+]?[0-9 ()-]{10,16}">
+                    <small>Include your country code if you are outside India.</small>
+                </div>
+
+                <div class="form-field">
+                    <label for="customer-address">Delivery Address <span>*</span></label>
+                    <textarea
+                        id="customer-address"
+                        name="address"
+                        autocomplete="street-address"
+                        rows="3"
+                        maxlength="300"
+                        required
+                        placeholder="House number, building, street and area"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="customer-city">City <span>*</span></label>
+                        <input
+                            type="text"
+                            id="customer-city"
+                            name="city"
+                            autocomplete="address-level2"
+                            maxlength="80"
+                            required
+                            placeholder="City">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="customer-pin">PIN Code <span>*</span></label>
+                        <input
+                            type="text"
+                            id="customer-pin"
+                            name="pin"
+                            autocomplete="postal-code"
+                            inputmode="numeric"
+                            maxlength="6"
+                            pattern="[0-9]{6}"
+                            required
+                            placeholder="6-digit PIN">
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="customer-landmark">Landmark <span class="optional">(Optional)</span></label>
+                    <input
+                        type="text"
+                        id="customer-landmark"
+                        name="landmark"
+                        maxlength="120"
+                        placeholder="Nearby landmark">
+                </div>
+
+                <div class="form-field">
+                    <label for="customer-note">Order Note <span class="optional">(Optional)</span></label>
+                    <textarea
+                        id="customer-note"
+                        name="note"
+                        rows="3"
+                        maxlength="300"
+                        placeholder="Any additional information"></textarea>
+                </div>
+
+                <p class="form-error" id="form-error" role="alert"></p>
+
+                <button type="submit" class="button button-primary checkout-submit">
+                    Place Order on WhatsApp
+                </button>
+
+                <p class="checkout-privacy-note">
+                    Your details will be included in the WhatsApp message you send to TOP STITCH.
+                </p>
+            </form>
+        </section>
+
+        <aside class="checkout-summary">
+            <p class="eyebrow">YOUR SELECTION</p>
+            <h2>Order Summary</h2>
+
+            <div id="checkout-items" class="checkout-items"></div>
+
+            <div class="checkout-summary-row">
+                <span>Total Items</span>
+                <span id="checkout-item-count">0</span>
+            </div>
+
+            <div class="checkout-summary-row">
+                <span>Subtotal</span>
+                <span id="checkout-subtotal">₹0</span>
+            </div>
+
+            <div class="checkout-summary-row">
+                <span>Delivery</span>
+                <span class="checkout-delivery">To be confirmed</span>
+            </div>
+
+            <div class="checkout-total-row">
+                <span>Total</span>
+                <strong id="checkout-total">₹0</strong>
+            </div>
+
+            <p class="checkout-summary-note">
+                Delivery charges and product availability will be confirmed by our team.
+                No online payment is required.
+            </p>
+
+            <a href="cart.html" class="checkout-edit-link">Edit Cart</a>
+        </aside>
+
+    </div>
+
+    <section class="checkout-empty" id="checkout-empty" hidden>
+        <h2>Your Cart Is Empty</h2>
+        <p>Add products to your cart before proceeding to checkout.</p>
+        <a href="shop.html" class="button button-primary">Explore Collection</a>
+    </section>
+
+    <section class="checkout-confirmation" id="checkout-confirmation" hidden>
+        <p class="eyebrow">NEXT STEP</p>
+        <h2>Complete Your Order on WhatsApp</h2>
+        <p>
+            WhatsApp should open with your order details. Send the message to submit
+            your order request. Your order is not confirmed until TOP STITCH confirms it.
+        </p>
+        <a href="shop.html" class="button button-secondary">Continue Shopping</a>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p class="footer-brand">TOP STITCH</p>
+    <p>Premium Readymade Kurta Pyjama · Established 1989</p>
+    <p>Old Panvel · 10 AM–9 PM</p>
+    <p>
+        <a href="https://www.instagram.com/topstitch_panvel/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        ·
+        <a href="https://wa.me/919892947294" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </p>
+    <p>© 2026 TOP STITCH. All rights reserved.</p>
+</footer>
+
+<nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="index.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">⌂</span>
+        <span>Home</span>
+    </a>
+    <a href="shop.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">▦</span>
+        <span>Shop</span>
+    </a>
+    <button type="button"
+            class="bottom-nav-item more-button"
+            id="more-button"
+            aria-expanded="false"
+            aria-controls="more-menu">
+        <span class="bottom-nav-icon">☰</span>
+        <span>More</span>
+    </button>
+</nav>
+
+<div class="more-menu" id="more-menu" hidden>
+    <a href="size-guide.html">Size Guide</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://www.instagram.com/topstitch_panvel/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://wa.me/919892947294" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/products.js"></script>
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,269 @@
+
+/* TOP STITCH — SIZE GUIDE PAGE */
+
+.size-guide-page {
+    background: var(--background, #FCFAF5);
+    color: var(--text, #1C1C1C);
+}
+
+/* HERO */
+
+.size-hero {
+    padding: 75px 8% 65px;
+    background: #F7F3EA;
+}
+
+.size-hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.size-hero .eyebrow,
+.size-guide-page .eyebrow {
+    color: #B08D57;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    margin-bottom: 18px;
+}
+
+.size-hero h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.12;
+    margin: 0 0 20px;
+}
+
+.size-hero-content > p:last-child {
+    max-width: 550px;
+    color: #6B6B6B;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* AVAILABLE SIZES */
+
+.size-options-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 25px;
+}
+
+.size-section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+.size-section-heading h2,
+.size-fit-content h2,
+.size-help-section h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(29px, 4vw, 40px);
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.size-section-heading > p:last-child {
+    color: #6B6B6B;
+    line-height: 1.7;
+}
+
+.size-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.size-card {
+    background: #FFFFFF;
+    border: 1px solid #E5E0D6;
+    padding: 30px 15px;
+    text-align: center;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.size-card:hover {
+    border-color: #B08D57;
+    transform: translateY(-3px);
+}
+
+.size-card span {
+    display: block;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 38px;
+    color: #B08D57;
+    margin-bottom: 8px;
+}
+
+.size-card p {
+    color: #6B6B6B;
+    font-size: 14px;
+}
+
+.size-note {
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 22px;
+}
+
+/* FIT GUIDANCE */
+
+.size-fit-section {
+    background: #F7F3EA;
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.size-fit-content {
+    max-width: 500px;
+    justify-self: end;
+}
+
+.size-fit-content > p:not(.eyebrow) {
+    color: #6B6B6B;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.size-fit-highlight {
+    max-width: 450px;
+    width: 100%;
+    background: #FCFAF5;
+    border: 1px solid #E5E0D6;
+    padding: 28px 32px;
+}
+
+.fit-highlight-number {
+    display: block;
+    color: #B08D57;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.size-fit-highlight h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.size-fit-highlight p {
+    color: #6B6B6B;
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.size-fit-highlight p:last-child {
+    margin-bottom: 0;
+}
+
+/* WHATSAPP HELP */
+
+.size-help-section {
+    background: #1C1C1C;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 65px 25px;
+}
+
+.size-help-section .eyebrow {
+    color: #B08D57;
+}
+
+.size-help-section h2 {
+    max-width: 650px;
+    margin: 0 auto 15px;
+}
+
+.size-help-section > p:not(.eyebrow) {
+    max-width: 550px;
+    margin: 0 auto 25px;
+    color: #D0D0D0;
+    line-height: 1.7;
+}
+
+.size-help-section .button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #B08D57;
+    color: #1C1C1C;
+    border: 1px solid #B08D57;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.size-help-section .button:hover {
+    background: #C5A16A;
+    border-color: #C5A16A;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .size-hero {
+        padding: 48px 22px 42px;
+        text-align: center;
+    }
+
+    .size-hero-content > p:last-child {
+        font-size: 15px;
+        margin: 0 auto;
+    }
+
+    .size-hero h1 {
+        font-size: 37px;
+    }
+
+    .size-options-section {
+        padding: 45px 18px;
+    }
+
+    .size-section-heading {
+        margin-bottom: 25px;
+    }
+
+    .size-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .size-card {
+        padding: 22px 10px;
+    }
+
+    .size-card span {
+        font-size: 32px;
+    }
+
+    .size-fit-section {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 45px 20px;
+    }
+
+    .size-fit-content {
+        justify-self: auto;
+    }
+
+    .size-fit-highlight {
+        padding: 24px;
+    }
+
+    .size-help-section {
+        padding: 48px 22px;
+    }
+
+    .size-help-section .button {
+        width: 100%;
+        max-width: 360px;
+    }
+}
