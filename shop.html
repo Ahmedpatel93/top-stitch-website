@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop the Collection | TOP STITCH</title>
+    <meta name="description" content="Explore premium readymade Kurta Pyjama from TOP STITCH, established in 1989 in Old Panvel.">
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/pages/shop.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="TOP STITCH Home">
+            <img src="assets/logo/top-stitch-logo.png"
+                 alt="TOP STITCH"
+                 class="brand-logo">
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="shop.html" class="nav-link active" aria-current="page">Shop</a>
+            <a href="size-guide.html" class="nav-link">Size Guide</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="cart.html" class="header-cart" aria-label="Shopping cart">
+            <span aria-hidden="true">🛒</span>
+            <span class="cart-count" id="header-cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+<main class="shop-page">
+
+    <!-- SHOP INTRODUCTION -->
+    <section class="shop-hero">
+        <p class="eyebrow">TOP STITCH · ESTABLISHED 1989</p>
+        <h1>The Collection</h1>
+        <p>
+            Traditional menswear, selected with care.
+            Discover our readymade Kurta Pyjama collection.
+        </p>
+    </section>
+
+    <!-- COLLECTION CONTROLS -->
+    <section class="shop-content">
+
+        <div class="shop-toolbar">
+            <div class="shop-category-tabs" aria-label="Filter by category">
+                <button class="category-tab active"
+                        type="button"
+                        data-category="All"
+                        aria-pressed="true">
+                    All Collection
+                </button>
+
+                <button class="category-tab"
+                        type="button"
+                        data-category="Kurta Pyjama"
+                        aria-pressed="false">
+                    Kurta Pyjama
+                </button>
+
+                <button class="category-tab"
+                        type="button"
+                        data-category="Pathani"
+                        aria-pressed="false">
+                    Pathani
+                </button>
+            </div>
+
+            <div class="shop-filters">
+                <label class="filter-control">
+                    <span>Colour</span>
+                    <select id="colour-filter">
+                        <option value="All">All Colours</option>
+                        <option value="White">White</option>
+                        <option value="Light Grey">Light Grey</option>
+                        <option value="Black">Black</option>
+                    </select>
+                </label>
+
+                <label class="filter-control">
+                    <span>Sort by</span>
+                    <select id="sort-filter">
+                        <option value="featured">Featured</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                        <option value="name">Name</option>
+                    </select>
+                </label>
+            </div>
+        </div>
+
+        <div class="shop-results-bar">
+            <p id="product-count" aria-live="polite">Loading collection...</p>
+            <button type="button" id="clear-filters" class="clear-filters">
+                Clear filters
+            </button>
+        </div>
+
+        <!-- JAVASCRIPT RENDERS PRODUCT CARDS HERE -->
+        <div class="shop-product-grid" id="shop-product-grid"></div>
+
+        <div class="shop-empty-state" id="shop-empty-state" hidden>
+            <h2>No products found</h2>
+            <p>Try another category or colour.</p>
+            <button type="button" class="button button-secondary" id="reset-empty-filters">
+                View All Products
+            </button>
+        </div>
+
+    </section>
+
+    <!-- WHATSAPP ASSISTANCE -->
+    <section class="shop-assistance">
+        <p class="eyebrow">NEED HELP CHOOSING?</p>
+        <h2>We're Here to Help.</h2>
+        <p>Contact us for assistance with sizes, colours and availability.</p>
+        <a class="button button-primary"
+           href="https://wa.me/919895969392"
+           target="_blank"
+           rel="noopener noreferrer">
+            Chat on WhatsApp
+        </a>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p class="footer-brand">TOP STITCH</p>
+    <p>Premium Readymade Kurta Pyjama · Established 1989</p>
+    <p>Old Panvel · 10 AM–9 PM</p>
+    <p>
+        <a href="https://www.instagram.com/topstitch_panvel/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        ·
+        <a href="https://wa.me/919895969392" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </p>
+    <p>© <span class="current-year">2026</span> TOP STITCH. All rights reserved.</p>
+</footer>
+
+<nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="index.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">⌂</span>
+        <span>Home</span>
+    </a>
+    <a href="shop.html" class="bottom-nav-item active" aria-current="page">
+        <span class="bottom-nav-icon">▦</span>
+        <span>Shop</span>
+    </a>
+    <button type="button"
+            class="bottom-nav-item more-button"
+            id="more-button"
+            aria-expanded="false"
+            aria-controls="more-menu">
+        <span class="bottom-nav-icon">☰</span>
+        <span>More</span>
+    </button>
+</nav>
+
+<div class="more-menu" id="more-menu" hidden>
+    <a href="size-guide.html">Size Guide</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://www.instagram.com/topstitch_panvel/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://wa.me/919895969392" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/products.js"></script>
+<script src="js/shop.js"></script>
+
+</body>
+</html>

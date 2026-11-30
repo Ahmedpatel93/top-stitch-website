@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | TOP STITCH</title>
+    <meta name="description" content="Discover premium readymade Kurta Pyjama by TOP STITCH, established in 1989.">
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/pages/product.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="TOP STITCH Home">
+            <img src="assets/logo/top-stitch-logo.png"
+                 alt="TOP STITCH"
+                 class="brand-logo">
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="shop.html" class="nav-link">Shop</a>
+            <a href="size-guide.html" class="nav-link">Size Guide</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="cart.html" class="header-cart" aria-label="Shopping cart">
+            <span aria-hidden="true">🛒</span>
+            <span class="cart-count" id="header-cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+<main class="product-page">
+
+    <!-- BREADCRUMB -->
+    <div class="product-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="shop.html">Collection</a>
+        <span>/</span>
+        <span id="breadcrumb-product">Product</span>
+    </div>
+
+    <section class="product-layout">
+
+        <!-- PRODUCT IMAGE -->
+        <div class="product-gallery">
+            <div class="product-main-image">
+                <img id="product-image"
+                     src=""
+                     alt=""
+                     fetchpriority="high">
+            </div>
+
+            <p class="product-image-note">
+                TOP STITCH · ESTABLISHED 1989
+            </p>
+        </div>
+
+        <!-- PRODUCT INFORMATION -->
+        <div class="product-information">
+
+            <p class="eyebrow">THE TOP STITCH COLLECTION</p>
+
+            <h1 id="product-name">Loading product...</h1>
+
+            <p class="product-price" id="product-price"></p>
+
+            <p class="product-description" id="product-description"></p>
+
+            <div class="product-detail-line">
+                <span>Colour</span>
+                <strong id="product-colour"></strong>
+            </div>
+
+            <div class="product-detail-line">
+                <span>Fabric</span>
+                <strong id="product-fabric"></strong>
+            </div>
+
+            <div class="product-stock" id="product-stock"></div>
+
+            <!-- SIZE SELECTION -->
+            <div class="product-option">
+                <div class="option-heading">
+                    <label>Select Size</label>
+                    <a href="size-guide.html">Size Guide</a>
+                </div>
+
+                <div class="size-options" id="size-options">
+                    <button type="button" data-size="S" aria-pressed="false">S</button>
+                    <button type="button" data-size="M" aria-pressed="false">M</button>
+                    <button type="button" data-size="L" aria-pressed="false">L</button>
+                    <button type="button" data-size="XL" aria-pressed="false">XL</button>
+                </div>
+
+                <p class="selection-error"
+                   id="size-error"
+                   aria-live="polite"></p>
+            </div>
+
+            <!-- QUANTITY -->
+            <div class="product-option">
+                <label for="product-quantity">Quantity</label>
+
+                <div class="quantity-control">
+                    <button type="button"
+                            id="quantity-minus"
+                            aria-label="Decrease quantity">−</button>
+
+                    <input id="product-quantity"
+                           type="number"
+                           min="1"
+                           max="10"
+                           value="1"
+                           inputmode="numeric"
+                           aria-label="Product quantity">
+
+                    <button type="button"
+                            id="quantity-plus"
+                            aria-label="Increase quantity">+</button>
+                </div>
+            </div>
+
+            <!-- PRIMARY ADD-TO-CART ACTION -->
+            <div class="product-actions">
+
+                <button type="button"
+                        id="add-to-cart"
+                        class="button button-primary product-add-button">
+                    Add to Cart
+                </button>
+
+                <!-- Confirmation appears directly below the first button -->
+                <div class="cart-feedback"
+                     id="cart-feedback"
+                     role="status"
+                     aria-live="polite"></div>
+
+                <a href="https://wa.me/919895969392"
+                   class="button button-secondary product-whatsapp-button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Ask Us on WhatsApp
+                </a>
+
+                <p class="ordering-note">
+                    Your order will be confirmed by our team.
+                    No online payment is required.
+                </p>
+
+            </div>
+
+            <!-- PRODUCT INFORMATION ACCORDIONS -->
+            <div class="product-details">
+
+                <details open>
+                    <summary>Product Details</summary>
+                    <p id="details-description"></p>
+                </details>
+
+                <details>
+                    <summary>Fabric &amp; Features</summary>
+                    <p id="details-fabric"></p>
+                </details>
+
+                <details>
+                    <summary>Ordering Information</summary>
+                    <p>
+                        Select your size and quantity, then add the product to your cart.
+                        At checkout, provide your details and send your order request
+                        through WhatsApp. Our team will confirm availability and
+                        delivery arrangements.
+                    </p>
+                </details>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- RELATED COLLECTION -->
+    <section class="related-products">
+        <p class="eyebrow">DISCOVER MORE</p>
+        <h2>Explore the Collection</h2>
+        <p>Discover more traditional styles from TOP STITCH.</p>
+        <a href="shop.html" class="button button-secondary">
+            View All Products
+        </a>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <p class="footer-brand">TOP STITCH</p>
+    <p>Premium Readymade Kurta Pyjama · Established 1989</p>
+    <p>Old Panvel · 10 AM–9 PM</p>
+
+    <p>
+        <a href="https://www.instagram.com/topstitch_panvel/"
+           target="_blank"
+           rel="noopener noreferrer">Instagram</a>
+        ·
+        <a href="https://wa.me/919895969392"
+           target="_blank"
+           rel="noopener noreferrer">WhatsApp</a>
+    </p>
+
+    <p>© 2026 TOP STITCH. All rights reserved.</p>
+</footer>
+
+<!-- MOBILE BOTTOM NAVIGATION -->
+<nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+
+    <a href="index.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon" aria-hidden="true">⌂</span>
+        <span>Home</span>
+    </a>
+
+    <a href="shop.html" class="bottom-nav-item active" aria-current="page">
+        <span class="bottom-nav-icon" aria-hidden="true">▦</span>
+        <span>Shop</span>
+    </a>
+
+    <button type="button"
+            class="bottom-nav-item more-button"
+            id="more-button"
+            aria-expanded="false"
+            aria-controls="more-menu">
+        <span class="bottom-nav-icon" aria-hidden="true">☰</span>
+        <span>More</span>
+    </button>
+
+</nav>
+
+<!-- MORE MENU -->
+<div class="more-menu" id="more-menu" hidden>
+    <a href="size-guide.html">Size Guide</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://www.instagram.com/topstitch_panvel/"
+       target="_blank"
+       rel="noopener noreferrer">Instagram</a>
+    <a href="https://wa.me/919895969392"
+       target="_blank"
+       rel="noopener noreferrer">WhatsApp</a>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/products.js"></script>
+<script src="js/product.js"></script>
+
+</body>
+</html>
