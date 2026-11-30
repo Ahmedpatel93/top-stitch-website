@@ -1,0 +1,31 @@
+body {
+    background: var(--color-cream);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+}
+
+p {
+    color: var(--color-muted);
+}
+
+.container {
+    width: min(
+        calc(100% - 36px),
+        var(--container-width)
+    );
+
+    margin-inline: auto;
+}
+
+section {
+    padding-block: var(--space-2xl);
+}

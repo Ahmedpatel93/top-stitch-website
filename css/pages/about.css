@@ -1,0 +1,163 @@
+
+/* ABOUT PAGE — CLEAN LAYOUT */
+
+.about-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+/* INTRODUCTION */
+
+.about-intro {
+    max-width: 850px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.about-intro .eyebrow {
+    margin-bottom: 18px;
+}
+
+.about-intro h1 {
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.about-description,
+.about-services {
+    max-width: 760px;
+    margin: 0 auto 14px;
+    line-height: 1.8;
+    color: var(--muted-text, #6B6B6B);
+}
+
+/* SHOP IMAGE */
+
+.about-store {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 55px;
+}
+
+.about-store img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 560px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* GOOGLE MAPS LOCATION */
+
+.about-location {
+    text-align: center;
+    padding: 35px 20px;
+    background: #F7F3EA;
+    border: 1px solid #E5E0D6;
+    border-radius: 8px;
+}
+
+.about-location .eyebrow {
+    margin-bottom: 12px;
+}
+
+.about-location h2 {
+    margin-bottom: 12px;
+}
+
+.about-location p:not(.eyebrow) {
+    margin-bottom: 22px;
+    color: #6B6B6B;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .about-page {
+        padding: 45px 18px;
+    }
+
+    .about-intro {
+        margin-bottom: 35px;
+        text-align: center;
+    }
+
+    .about-intro h1 {
+        font-size: 32px;
+    }
+
+    .about-description,
+    .about-services {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .about-store {
+        margin-bottom: 30px;
+    }
+
+    .about-store img {
+        border-radius: 6px;
+    }
+
+    .about-location {
+        padding: 30px 16px;
+    }
+
+    .about-location h2 {
+        font-size: 25px;
+    }
+
+    .about-location .button {
+        width: 100%;
+        display: inline-flex;
+        justify-content: center;
+    }
+}
+/* REDUCE ABOUT PAGE SPACING */
+
+.about-page {
+    padding-top: 35px;
+    padding-bottom: 40px;
+}
+
+.about-intro {
+    margin-bottom: 25px;
+}
+/* TIGHTER ABOUT PAGE SPACING */
+
+.about-page {
+    padding-top: 10px !important;
+    padding-bottom: 25px !important;
+}
+
+.about-intro {
+    margin-top: 15px !important;
+    margin-bottom: 12px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.about-intro .eyebrow {
+    margin-top: 5px !important;
+    margin-bottom: 8px !important;
+}
+
+.about-intro h1 {
+    margin-top: 12px !important;
+    margin-bottom: 10px !important;
+}
+
+.about-description,
+.about-services {
+    margin-top: 20px !important;
+    margin-bottom: 6px !important;
+}
+
+.about-store {
+    margin-top: 12px !important;
+    margin-bottom: 2px !important;
+}

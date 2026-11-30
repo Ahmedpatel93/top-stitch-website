@@ -1,0 +1,18 @@
+@media (min-width: 768px) {
+
+    .container {
+        width: min(
+            calc(100% - 64px),
+            var(--container-width)
+        );
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    section {
+        padding-block: var(--space-3xl);
+    }
+
+}
