@@ -38,6 +38,72 @@ document.addEventListener("DOMContentLoaded", () => {
     }).format(amount);
 
     document.title = `${product.name} | TOP STITCH`;
+    // Dynamic SEO metadata
+const pageTitle = `${product.name} in ${product.colour} | TOP STITCH Panvel`;
+
+const pageDescription =
+    `${product.description} ${product.name} in ${product.colour}, made with ${product.fabric}. Available at TOP STITCH, Old Panvel. Established in 1989.`;
+
+document.title = pageTitle;
+
+function updateMeta(attribute, key, content) {
+    let element = document.querySelector(`meta[${attribute}="${key}"]`);
+
+    if (!element) {
+        element = document.createElement("meta");
+        element.setAttribute(attribute, key);
+        document.head.appendChild(element);
+    }
+
+    element.setAttribute("content", content);
+}
+
+updateMeta("name", "description", pageDescription);
+
+updateMeta("property", "og:title", pageTitle);
+updateMeta("property", "og:description", pageDescription);
+updateMeta("property", "og:image",
+    new URL(product.image, window.location.href).href
+);
+updateMeta("property", "og:url", window.location.href);
+
+// Dynamic canonical URL
+let canonical = document.querySelector('link[rel="canonical"]');
+
+if (!canonical) {
+    canonical = document.createElement("link");
+    canonical.rel = "canonical";
+    document.head.appendChild(canonical);
+}
+
+canonical.href = window.location.href;
+
+// Product structured data
+const productSchema = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": product.name,
+    "image": new URL(product.image, window.location.href).href,
+    "description": pageDescription,
+    "sku": product.id,
+    "brand": {
+        "@type": "Brand",
+        "name": "TOP STITCH"
+    },
+    "offers": {
+        "@type": "Offer",
+        "price": product.price,
+        "priceCurrency": "INR",
+        "availability": product.stock
+            ? "https://schema.org/InStock"
+            : "https://schema.org/OutOfStock"
+    }
+};
+
+const schemaScript = document.createElement("script");
+schemaScript.type = "application/ld+json";
+schemaScript.textContent = JSON.stringify(productSchema);
+document.head.appendChild(schemaScript);
     name.textContent = product.name;
     price.textContent = formatPrice(product.price);
     description.textContent = product.description;
